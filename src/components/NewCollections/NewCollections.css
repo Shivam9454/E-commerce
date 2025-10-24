@@ -1,0 +1,33 @@
+.newcollections {
+  width: 100%;
+  padding: 50px 140px;
+  text-align: center;
+  background-color: #fff;
+  
+}
+
+.newcollections h1 {
+  font-size: 36px;
+  font-weight: 600;
+  color: #171717;
+  margin-bottom: 5px;
+}
+
+.newcollections hr {
+  width: 100px;
+  height: 4px;
+  background-color: #252525;
+  border: none;
+  margin: 0 auto 40px;
+  border-radius: 2px;
+  
+}
+
+/* grid layout for products */
+.new-collections {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 30px;
+  justify-items: center;
+}
+
